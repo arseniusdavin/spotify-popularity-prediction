@@ -14,6 +14,10 @@ It adds two features to the data: the number of artists and the release month.
 
 The file needs these columns: `artists`, `year`, `release_date`, `acousticness`, `danceability`, `duration_ms`, `energy`, `explicit`, `instrumentalness`, `key`, `liveness`, `loudness`, `mode`, `speechiness`, `tempo`, `valence`, `popularity`.
 
+## AI help
+
+I wrote this project with help from AI.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
