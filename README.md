@@ -2,6 +2,8 @@
 
 Predicts how popular a song is from its audio features, using a random forest in scikit-learn. It prints the model's error and shows which features matter most.
 
+I use this project to teach data science.
+
 It adds two features to the data: the number of artists and the release month.
 
 ## Run it
